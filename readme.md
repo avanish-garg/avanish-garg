@@ -42,11 +42,11 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 <!-- REPOS:START -->
 | Repository | Merged | Open | Focus |
 | --- | ---: | ---: | --- |
+| [temporalio/ai-integrations](https://github.com/temporalio/ai-integrations/pulls?q=is%3Apr+author%3Aavanish-garg) | 9 | 1 | OpenAI Agents plugin: tool metadata, tool argument errors, RunState resume; Gemini permanent-error handling |
 | [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3Aavanish-garg) | 8 | 0 | Mask-hole dataset export, CompactMask.resize parity, CSV export of array data |
-| [temporalio/ai-integrations](https://github.com/temporalio/ai-integrations/pulls?q=is%3Apr+author%3Aavanish-garg) | 8 | 0 | OpenAI Agents plugin: tool metadata, tool argument errors, RunState resume; Gemini permanent-error handling |
+| [lancedb/lancedb](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Aavanish-garg) | 6 | 0 | Embedding retry/backoff on permanent errors, optimize() keeping tagged versions |
+| [temporalio/sdk-python](https://github.com/temporalio/sdk-python/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 1 | Workflow update validator checks, Annotated parameter hints |
 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 0 | Anthropic prompt caching and OpenAI Agents strict mode (Python), cache-breakpoint fix (TypeScript) |
-| [lancedb/lancedb](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 0 | Embedding retry/backoff on permanent errors, optimize() keeping tagged versions |
-| [temporalio/sdk-python](https://github.com/temporalio/sdk-python/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 0 | Workflow update validator checks, Annotated parameter hints |
 | [docling-project/docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 2 | Office backends: DOCX/ODF footnotes, PPTX formatting and hyperlinks |
 | [mlflow/mlflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 2 | Experiment and run restore, prompt search ordering, GCS/Azure presigned URLs |
 | [truera/trulens](https://github.com/truera/trulens/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 1 | Bedrock and LangChain provider fixes, Cursor token usage |
@@ -65,14 +65,14 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflows/update-readme.yml)._
 
 <!-- ACTIVITY:START -->
-- **[qdrant/qdrant]** [fix: sync GRPC_ENDPOINT_WHITELIST with its REST metrics sibling](https://github.com/qdrant/qdrant/pull/10968) &mdash; _merged_
-- **[celery/celery]** [index tasks by the worker and type known at event time](https://github.com/celery/celery/pull/10988) &mdash; _merged_
-- **[roboflow/supervision]** [fix(detection): anchor empty masks at box center for `CENTER_OF_MASS`](https://github.com/roboflow/supervision/pull/2976) &mdash; _merged_
-- **[roboflow/supervision]** [fix(key_points): validate data length in `KeyPoints.__setitem__`](https://github.com/roboflow/supervision/pull/2974) &mdash; _merged_
-- **[roboflow/supervision]** [fix(detection): stop NMM from merging detections that do not overlap at threshold 0](https://github.com/roboflow/supervision/pull/2972) &mdash; _merged_
-- **[roboflow/supervision]** [fix(dataset): keep the train item that float rounding drops in split](https://github.com/roboflow/supervision/pull/2969) &mdash; _merged_
+- **[temporalio/ai-integrations]** [[python/strands_agents] fail or cancel the workflow when a model call after a tool call fails or is cancelled](https://github.com/temporalio/ai-integrations/pull/754) &mdash; _merged_
+- **[lancedb/lancedb]** [fix(python): pass the full-text query text to rerankers](https://github.com/lancedb/lancedb/pull/5394) &mdash; _merged_
+- **[lancedb/lancedb]** [fix(python): stop create_index from silently dropping legacy parameters](https://github.com/lancedb/lancedb/pull/5396) &mdash; _merged_
+- **[temporalio/sdk-python]** [Encode search attributes before adding the upsert command](https://github.com/temporalio/sdk-python/pull/2201) &mdash; _open_
+- **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
+- **[lancedb/lancedb]** [fix(python): honor fast_search in sync hybrid search](https://github.com/lancedb/lancedb/pull/5392) &mdash; _merged_
 
-_Last updated 2026-12-03 06:05 UTC._
+_Last updated 2026-12-04 14:13 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
