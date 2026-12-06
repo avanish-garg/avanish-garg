@@ -72,7 +72,7 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 - **[lancedb/lancedb]** [fix(python): honor fast_search in sync hybrid search](https://github.com/lancedb/lancedb/pull/5392) &mdash; _merged_
 
-_Last updated 2026-12-05 15:05 UTC._
+_Last updated 2026-12-06 15:05 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
