@@ -43,7 +43,7 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 | Repository | Merged | Open | Focus |
 | --- | ---: | ---: | --- |
 | [temporalio/ai-integrations](https://github.com/temporalio/ai-integrations/pulls?q=is%3Apr+author%3Aavanish-garg) | 9 | 1 | OpenAI Agents plugin: tool metadata, tool argument errors, RunState resume; Gemini permanent-error handling |
-| [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3Aavanish-garg) | 8 | 1 | Mask-hole dataset export, CompactMask.resize parity, CSV export of array data |
+| [roboflow/supervision](https://github.com/roboflow/supervision/pulls?q=is%3Apr+author%3Aavanish-garg) | 9 | 0 | Mask-hole dataset export, CompactMask.resize parity, CSV export of array data |
 | [lancedb/lancedb](https://github.com/lancedb/lancedb/pulls?q=is%3Apr+author%3Aavanish-garg) | 6 | 0 | Embedding retry/backoff on permanent errors, optimize() keeping tagged versions |
 | [docling-project/docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 2 | Office backends: DOCX/ODF footnotes, PPTX formatting and hyperlinks |
 | [temporalio/sdk-python](https://github.com/temporalio/sdk-python/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 1 | Workflow update validator checks, Annotated parameter hints |
@@ -65,14 +65,14 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflows/update-readme.yml)._
 
 <!-- ACTIVITY:START -->
+- **[roboflow/supervision]** [fix(detection): measure the exact edge distance in `filter_segments_by_distance`](https://github.com/roboflow/supervision/pull/3244) &mdash; _merged_
 - **[docling-project/docling]** [fix(pptx): preserve run-level hyperlinks and character formatting](https://github.com/docling-project/docling/pull/4443) &mdash; _merged_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail or cancel the workflow when a model call after a tool call fails or is cancelled](https://github.com/temporalio/ai-integrations/pull/754) &mdash; _merged_
-- **[lancedb/lancedb]** [fix(python): pass the full-text query text to rerankers](https://github.com/lancedb/lancedb/pull/5394) &mdash; _merged_
-- **[roboflow/supervision]** [fix(detection): measure the exact edge distance in `filter_segments_by_distance`](https://github.com/roboflow/supervision/pull/3244) &mdash; _open_
 - **[docling-project/docling]** [fix(asciidoc): keep a paragraph attached with a list continuation in its list item](https://github.com/docling-project/docling/pull/5865) &mdash; _open_
 - **[temporalio/sdk-python]** [Encode search attributes before adding the upsert command](https://github.com/temporalio/sdk-python/pull/2201) &mdash; _open_
+- **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 
-_Last updated 2026-12-10 21:52 UTC._
+_Last updated 2026-12-11 22:46 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
