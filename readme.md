@@ -72,7 +72,7 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[temporalio/sdk-python]** [Encode search attributes before adding the upsert command](https://github.com/temporalio/sdk-python/pull/2201) &mdash; _open_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 
-_Last updated 2026-12-13 20:48 UTC._
+_Last updated 2026-12-15 00:17 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
