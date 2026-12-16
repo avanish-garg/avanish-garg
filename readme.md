@@ -72,7 +72,7 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail or cancel the workflow when a model call after a tool call fails or is cancelled](https://github.com/temporalio/ai-integrations/pull/754) &mdash; _merged_
 
-_Last updated 2026-12-16 01:50 UTC._
+_Last updated 2026-12-16 16:38 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
