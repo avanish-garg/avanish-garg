@@ -52,7 +52,7 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 | [truera/trulens](https://github.com/truera/trulens/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 1 | Bedrock and LangChain provider fixes, Cursor token usage |
 | [collabora/WhisperLive](https://github.com/collabora/WhisperLive/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 0 | OpenVINO backend: prompts, hotwords, diarization |
 | [getlago/lago-api](https://github.com/getlago/lago-api/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 0 | Coupon and add-on lifecycle webhooks |
-| [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 1 | Listener hooks for task retries and DAG pause state |
+| [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 2 | Listener hooks for task retries and DAG pause state |
 | [celery/celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 1 | Chord errbacks given as a single signature |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 1 | gRPC metrics whitelist, public gRPC Quotas service |
 | [weaviate/weaviate](https://github.com/weaviate/weaviate/pulls?q=is%3Apr+author%3Aavanish-garg) | 0 | 4 | Backup API, tenant filtering, reranker config |
@@ -68,11 +68,11 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[temporalio/sdk-python]** [Encode search attributes before adding the upsert command](https://github.com/temporalio/sdk-python/pull/2201) &mdash; _merged_
 - **[roboflow/supervision]** [fix(detection): measure the exact edge distance in `filter_segments_by_distance`](https://github.com/roboflow/supervision/pull/3244) &mdash; _merged_
 - **[docling-project/docling]** [fix(pptx): preserve run-level hyperlinks and character formatting](https://github.com/docling-project/docling/pull/4443) &mdash; _merged_
+- **[apache/airflow]** [Fix airflow config update --fix breaking multi-line config values](https://github.com/apache/airflow/pull/79345) &mdash; _open_
 - **[docling-project/docling]** [fix(asciidoc): keep a paragraph attached with a list continuation in its list item](https://github.com/docling-project/docling/pull/5865) &mdash; _open_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
-- **[temporalio/ai-integrations]** [[python/strands_agents] fail or cancel the workflow when a model call after a tool call fails or is cancelled](https://github.com/temporalio/ai-integrations/pull/754) &mdash; _merged_
 
-_Last updated 2026-12-17 12:15 UTC._
+_Last updated 2026-12-18 11:54 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
