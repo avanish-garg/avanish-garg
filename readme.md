@@ -72,7 +72,7 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[docling-project/docling]** [fix(asciidoc): keep a paragraph attached with a list continuation in its list item](https://github.com/docling-project/docling/pull/5865) &mdash; _open_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 
-_Last updated 2026-12-24 13:07 UTC._
+_Last updated 2026-12-25 12:58 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
