@@ -48,10 +48,10 @@ Pull requests across the AI/ML and infrastructure projects below (merged and cur
 | [temporalio/sdk-python](https://github.com/temporalio/sdk-python/pulls?q=is%3Apr+author%3Aavanish-garg) | 4 | 0 | Workflow update validator checks, Annotated parameter hints |
 | [docling-project/docling](https://github.com/docling-project/docling/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 2 | Office backends: DOCX/ODF footnotes, PPTX formatting and hyperlinks |
 | [ComposioHQ/composio](https://github.com/ComposioHQ/composio/pulls?q=is%3Apr+author%3Aavanish-garg) | 3 | 0 | Anthropic prompt caching and OpenAI Agents strict mode (Python), cache-breakpoint fix (TypeScript) |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 2 | Experiment and run restore, prompt search ordering, GCS/Azure presigned URLs |
 | [truera/trulens](https://github.com/truera/trulens/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 1 | Bedrock and LangChain provider fixes, Cursor token usage |
 | [collabora/WhisperLive](https://github.com/collabora/WhisperLive/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 0 | OpenVINO backend: prompts, hotwords, diarization |
 | [getlago/lago-api](https://github.com/getlago/lago-api/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 0 | Coupon and add-on lifecycle webhooks |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 2 | 0 | Experiment and run restore, prompt search ordering, GCS/Azure presigned URLs |
 | [apache/airflow](https://github.com/apache/airflow/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 2 | Listener hooks for task retries and DAG pause state |
 | [celery/celery](https://github.com/celery/celery/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 1 | Chord errbacks given as a single signature |
 | [qdrant/qdrant](https://github.com/qdrant/qdrant/pulls?q=is%3Apr+author%3Aavanish-garg) | 1 | 1 | gRPC metrics whitelist, public gRPC Quotas service |
@@ -72,7 +72,7 @@ _Auto-updated by a scheduled GitHub Action — see [workflow](./.github/workflow
 - **[docling-project/docling]** [fix(asciidoc): keep a paragraph attached with a list continuation in its list item](https://github.com/docling-project/docling/pull/5865) &mdash; _open_
 - **[temporalio/ai-integrations]** [[python/strands_agents] fail the model activity without retries on a permanent provider error](https://github.com/temporalio/ai-integrations/pull/756) &mdash; _open_
 
-_Last updated 2026-12-26 12:18 UTC._
+_Last updated 2026-12-27 12:33 UTC._
 <!-- ACTIVITY:END -->
 
 ## Writing
